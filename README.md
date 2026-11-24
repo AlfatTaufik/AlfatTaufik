@@ -1,66 +1,25 @@
-<div align="center">
+# Hi, I'm Alfat
 
-[![An image of @alfattaufik's Holopin badges, which is a link to view their full Holopin profiles](https://holopin.me/alfattaufik)](https://holopin.io/@alfattaufik)
-<h1 align="center">Sehr Interessant!</h1>
+Computer Science student at Binus University on a full BCA PPTI scholarship, and a BNSP-certified Junior Programmer. I build web apps, work with LLM APIs in Python, and teach programming to kids in Japan, the USA and the UK, in English.
 
-[![Twitter/X](https://skillicons.dev/icons?i=instagram)](https://www.instagram.com/alfattaufik/) &nbsp;
-[![LinkedIn](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/alfat-nurhidayat-0831aa25b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app) &nbsp;
-[![Gmail](https://skillicons.dev/icons?i=gmail)](mailto:alfatnurhidayatrevisi@gmail.com?subject=Hello%20Alfat,%20From%20Github)
+Right now I'm on a six-month roadmap from Python to machine learning and LLMs. You can follow it in [AI Dev Tracker](https://alfattaufik.github.io/ai-dev-tracker/).
 
-</div>
+[Portfolio](https://alfat-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/alfattn) · [Email](mailto:alfattaufiknh@gmail.com)
 
-- 🔭 I’m currently A Student at [SMK N 1 Purwokerto](https://smkn1purwokerto.sch.id/)
-- 🌱 I’m passionate about [Dotnet, ML(Python),C#](https://learn.microsoft.com/id-id/training/) and [Web Dev, UI/UX](https://dev-foralfat.pantheonsite.io/).
-- 📝 I’m aiming to read **at least one commit per day** starting from November 2023.
-- 🏆 I'm striving to increase my [GitHub stats rating](#🏆-my-stats) by contributing to [open source](https://opensource.com/resources/what-open-source).
-- ⚡ Other Things: I read books, play the piano, and sleeps sometimes!
+## Selected work
 
-<div align="center">
+| Project | What it is | Built with |
+|---|---|---|
+| [Nusa Track](https://github.com/AlfatTaufik/Budget-track) · [live](https://budget-track-chi.vercel.app) | Personal finance tracker with budget envelopes, investments and cloud sync. Has a demo mode. | React, Zustand, Supabase |
+| [AI Dev Tracker](https://github.com/AlfatTaufik/ai-dev-tracker) · [live](https://alfattaufik.github.io/ai-dev-tracker/) | Offline-first learning tracker. Edits made on two offline devices are merged, not overwritten. | JavaScript, Firebase, PWA |
+| [Trash2Cash](https://github.com/AlfatTaufik/trash2cash) · [live](https://prototype-t2-c.vercel.app) | Learn waste sorting by dragging photographed trash into a bin. | JavaScript, Pointer Events, Web Audio |
+| [UGM Nexus](https://github.com/AlfatTaufik/ugm-nexus-ai) | Campus chatbot that also reads PDFs and photos. My university final project. | Python, Chainlit, Gemini |
+| [Portfolio site](https://github.com/AlfatTaufik/alfat-portfolio) · [live](https://alfat-portfolio.vercel.app) | Case studies, resume and teaching pages. | React, Vite, Motion |
 
-## 💡 Quote Of The Day:
+## Background
 
-[![A random quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)](https://github.com/piyushsuthar/github-readme-quotes)
+- 1st place, IT Software Solutions for Business, LKS SMK Banyumas 2024
+- BCA PPTI scholar 2026 and Bank Indonesia scholar (GenBI) 2024
+- Software developer intern at OpsGuide.ai: Python automation and AI API integration
 
-## 💻 My Tech Stack:
-
-[![CSharp, .NET, Node.js, JavaScript, CSS, Figma, MySQL,SQLServer Python?](https://skillicons.dev/icons?i=cs,dotnet,nodejs,js,css,figma,mysql,py)](https://skillicons.dev)
-
-## 📖 Read My Blogs:
-
-<p>
-    <a target="_blank"href="https://dev.to/alfattaufik"><img alt="dev.to" src="https://img.shields.io/badge/dev.to-0A0A0A?style=for-the-badge&logo=dev.to&logoColor=white" /></a>&nbsp;&nbsp;
-    <a target="_blank"https://medium.com/@alfatnurhidayatrevisi"><img alt="Medium" src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" /></a>&nbsp;&nbsp;
-</p>
-
-## 🏆 My Stats:
-
-<p>
-    <img height=175 alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=AlfatTaufik&show_icons=true&count_private=true&theme=dark" />&nbsp;&nbsp;
-    <img height=175 alt="Most Used Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlfatTaufik&layout=compact&theme=dark" />&nbsp;&nbsp;
-    <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><h2 align="center">⚡Activity Graph:</h2>
-    <img align="center" src="https://github-readme-activity-graph.vercel.app/graph?username=AlfatTaufik&theme=tokyo-night"/>
-
-</p>
-
-## 🤝 My Contributions and [POAPs](https://www.gitpoap.io/p/0x994cca07c9f25fe84211ea61b61eab5552a32c6d):
-
-<p>
-    <a target="_blank"href="https://www.gitpoap.io/gp/893"><img height=175 alt="Taiko GitHub Contributor 2023" src="https://www.gitpoap.io/_next/image?url=https%3A%2F%2Fassets.poap.xyz%2Fgitpoap3a-2023-taiko-contributor-2022-logo-1671723111328.png&w=750&q=75" />&nbsp;&nbsp;
-    <a target="_blank"href="https://www.gitpoap.io/gp/879"><img height=175 alt="Ethereum.org GitHub Contributor 2023" src="https://www.gitpoap.io/_next/image?url=https%3A%2F%2Fassets.poap.xyz%2Fgitpoap3a-2023-ethereumorg-contributor-2022-logo-1671568487547.png&w=750&q=75" />&nbsp;&nbsp;
-    <a target="_blank"href="https://poap.gallery/event/128736"><img height=175 alt="ZK-Roller-Coaster Taiko Research Contributor" src="https://assets.poap.xyz/taiko-research-contributors-2023-logo-1685987761596.png" />&nbsp;&nbsp;
-    <a target="_blank" href="https://collectors.poap.xyz/en-US/token/6673781"><img height=175 alt="Double Your DeFi Cohort 2: May 2023" src="https://assets.poap.xyz/0c6eaacb-d527-479b-8a0e-d9e60726851d.png" />&nbsp;&nbsp;
-</p>
-
-## 🎮 When I'm AFK:
-
-![PlayStation 5](https://img.shields.io/badge/Playstation%205-003791?style=for-the-badge&logo=playstation-5&logoColor=white) &nbsp;
-![Switch](https://img.shields.io/badge/Switch-E60012?style=for-the-badge&logo=nintendo-switch&logoColor=white) &nbsp;
-![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white) &nbsp;
-![Netflix](https://img.shields.io/badge/Netflix-E50914?style=for-the-badge&logo=netflix&logoColor=white) &nbsp;
-![Crunchyroll](https://img.shields.io/badge/Crunchyroll-F47521?style=for-the-badge&logo=crunchyroll&logoColor=white)
-
-## 🎮 When I'm Bored:
-<<a href="https://app.daily.dev/yama15"><img src="https://api.daily.dev/devcards/v2/GfisdEhI1uZ95eUmJzpsa.png?type=wide&r=5e8" width="652" alt="Yama's Dev Card"/></a>
-
-
-</div>
+**I use:** Python · JavaScript · React · C / C++ · C# · SQL · Supabase · Figma
