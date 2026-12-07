@@ -1,5 +1,7 @@
 # Hi, I'm Alfat
 
+[![An image of @alfattaufik's Holopin badges, which is a link to view their full Holopin profiles](https://holopin.me/alfattaufik)](https://holopin.io/@alfattaufik)
+
 Computer Science student at Binus University on a full BCA PPTI scholarship, and a BNSP-certified Junior Programmer. I build web apps, work with LLM APIs in Python, and teach programming to kids in Japan, the USA and the UK, in English.
 
 Right now I'm on a six-month roadmap from Python to machine learning and LLMs. You can follow it in [AI Dev Tracker](https://alfattaufik.github.io/ai-dev-tracker/).
